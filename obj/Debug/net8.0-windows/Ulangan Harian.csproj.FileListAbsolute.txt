@@ -1,0 +1,16 @@
+D:\_XI PPLG 1\Belajar\Ulangan Harian\bin\Debug\net8.0-windows\Ulangan Harian.exe
+D:\_XI PPLG 1\Belajar\Ulangan Harian\bin\Debug\net8.0-windows\Ulangan Harian.deps.json
+D:\_XI PPLG 1\Belajar\Ulangan Harian\bin\Debug\net8.0-windows\Ulangan Harian.runtimeconfig.json
+D:\_XI PPLG 1\Belajar\Ulangan Harian\bin\Debug\net8.0-windows\Ulangan Harian.dll
+D:\_XI PPLG 1\Belajar\Ulangan Harian\bin\Debug\net8.0-windows\Ulangan Harian.pdb
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan_Harian.Form1.resources
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.csproj.GenerateResource.cache
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.GeneratedMSBuildEditorConfig.editorconfig
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.AssemblyInfoInputs.cache
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.AssemblyInfo.cs
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.csproj.CoreCompileInputs.cache
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.dll
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\refint\Ulangan Harian.dll
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.pdb
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\Ulangan Harian.genruntimeconfig.cache
+D:\_XI PPLG 1\Belajar\Ulangan Harian\obj\Debug\net8.0-windows\ref\Ulangan Harian.dll
